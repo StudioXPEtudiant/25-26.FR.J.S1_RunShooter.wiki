@@ -2,7 +2,7 @@
 On travail ici mais notre boss nous a pas dis les horreurs qui si cachent
 
 **Qu'est ce qu'on fait la:**
-On a des dettes car notre sœur a un cancer en phase terminal et on a pas assez de sous pour payer la recherche et développement donc l'Urssaf nous traque pour payer mais le boulot donne 40 000$ par mois et doit travailler la nuit
+On a des dettes car notre sœur a un cancer en phase terminal et on a pas assez de sous pour payer la recherche et développement donc l'Urssaf nous traque pour payer mais le boulot donne 40 000$ par mois mais le joueur doit travailler la nuit travailler la nuit
 
 **Personnage secondaire:**
 Sœur malade, boss, Chaos, différent type de PNJ, Quetzalcóatl, Thunderbird, Morris et Borris
