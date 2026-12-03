@@ -1,1 +1,1 @@
-**Ce jeu à été créer en septembre 2025 par Clément (le dictateur (Stalin) (concepteur)) et Mischa (cofondateur et graphiste) nous avons adopté heu embauché Mehdi (esclave chouchou (graphiste)) et Quentin (esclave programmeur).**
+**Ce jeu à été créer en septembre 2025 par Clément (le dictateur (Staline(concepteur))) et Mischa (cofondateur et esclave rebelle (graphiste)) nous avons adopté heu embauché Mehdi (esclave chouchou (graphiste)) et Quentin (esclave suiveur (programmeur)).**
