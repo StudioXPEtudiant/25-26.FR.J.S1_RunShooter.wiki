@@ -18,4 +18,7 @@ On a des dettes car notre sœur a un cancer et on a pas assez de sous pour payer
 **Où:**
 Près d'une foret dans le Wisconsin
 
+**Electrochoc**
+Nous pourrons découvrir dans des conversation ou indice laissé des choses encore plus gore et effrayant que ce que le pense
+
 
